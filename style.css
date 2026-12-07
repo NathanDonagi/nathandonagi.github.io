@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #fafafa;
+  color: #222;
+  text-align: center;
+}
+h1 { margin: 0; }
+p { margin: 0; max-width: 36rem; font-size: 1.1rem; }
+.video {
+  width: min(560px, 100%);
+  aspect-ratio: 16 / 9;
+}
+.video iframe { width: 100%; height: 100%; border: 0; }
+.webring { display: flex; gap: 1rem; }
+.webring a {
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #222;
+  border-radius: 6px;
+  color: #222;
+  text-decoration: none;
+}
+.webring a:hover { background: #222; color: #fafafa; }
+.award-img { max-width: min(400px, 100%); height: auto; }
